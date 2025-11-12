@@ -1,0 +1,44 @@
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\bin\Debug\fazerprogs.exe.config
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\bin\Debug\fazerprogs.exe
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\bin\Debug\fazerprogs.pdb
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\bin\Debug\MetroFramework.dll
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.AssemblyReference.cache
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\obj\Debug\fazerprogs.Form1.resources
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\obj\Debug\fazerprogs.Properties.Resources.resources
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.GenerateResource.cache
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.CoreCompileInputs.cache
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.CopyComplete
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\obj\Debug\fazerprogs.exe
+C:\Users\1111\source\repos\fazerprogs\fazerprogs\obj\Debug\fazerprogs.pdb
+J:\Новая папка\fazerprogs\fazerprogs\bin\Debug\fazerprogs.exe.config
+J:\Новая папка\fazerprogs\fazerprogs\bin\Debug\fazerprogs.exe
+J:\Новая папка\fazerprogs\fazerprogs\bin\Debug\fazerprogs.pdb
+J:\Новая папка\fazerprogs\fazerprogs\bin\Debug\MetroFramework.dll
+J:\Новая папка\fazerprogs\fazerprogs\bin\Debug\MetroFramework.Fonts.dll
+J:\Новая папка\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.AssemblyReference.cache
+J:\Новая папка\fazerprogs\fazerprogs\obj\Debug\fazerprogs.Form1.resources
+J:\Новая папка\fazerprogs\fazerprogs\obj\Debug\fazerprogs.Properties.Resources.resources
+J:\Новая папка\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.GenerateResource.cache
+J:\Новая папка\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.CoreCompileInputs.cache
+J:\Новая папка\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.Up2Date
+J:\Новая папка\fazerprogs\fazerprogs\obj\Debug\fazerprogs.exe
+J:\Новая папка\fazerprogs\fazerprogs\obj\Debug\fazerprogs.pdb
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\bin\Debug\fazerprogs.exe.config
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\bin\Debug\fazerprogs.exe.manifest
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\bin\Debug\fazerprogs.application
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\bin\Debug\fazerprogs.exe
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\bin\Debug\fazerprogs.pdb
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\bin\Debug\MetroFramework.dll
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.AssemblyReference.cache
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.Form1.resources
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.Properties.Resources.resources
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.GenerateResource.cache
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.CoreCompileInputs.cache
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.exe.manifest
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.application
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.csproj.Up2Date
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.exe
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.pdb
+C:\Users\Nikita\Desktop\fazerprogs\fazerprogs\obj\Debug\fazerprogs.Form2.resources
